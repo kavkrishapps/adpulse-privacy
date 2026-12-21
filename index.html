@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — AdPulse for AdMob</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f9fa;
+      --surface: #ffffff;
+      --ink: #202124;
+      --muted: #5f6368;
+      --border: #dadce0;
+      --accent: #1a73e8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121316;
+        --surface: #1b1d21;
+        --ink: #e8eaed;
+        --muted: #9aa0a6;
+        --border: #3c4043;
+        --accent: #8ab4f8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 32px 18px 56px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    nav {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 24px;
+      font-size: 14px;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+    h2 { margin: 28px 0 10px; font-size: 18px; }
+    p, li { color: var(--ink); font-size: 15px; }
+    .updated { color: var(--muted); margin: 0 0 24px; font-size: 14px; }
+    .callout {
+      border-left: 4px solid var(--accent);
+      background: color-mix(in srgb, var(--accent) 8%, transparent);
+      padding: 12px 16px;
+      border-radius: 0 10px 10px 0;
+      margin: 18px 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88em;
+      padding: 2px 5px;
+      border-radius: 5px;
+      background: color-mix(in srgb, var(--muted) 15%, transparent);
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="index.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 21 December 2026</p>
+
+    <p>
+      <strong>AdPulse for AdMob</strong> (package <code>com.adpulse.admob</code>) is an unofficial Android client
+      published by <strong>KavKrish Apps</strong> that lets Google AdMob publishers view their earnings,
+      performance reports, apps, and ad units using the official Google AdMob API. This Privacy Policy explains
+      what data the app accesses, how it is handled, and the controls you have.
+    </p>
+
+    <div class="callout">
+      <strong>No Backend Servers &amp; No Data Collection:</strong> AdPulse communicates directly from your
+      Android device to Google's official AdMob API (<code>admob.googleapis.com</code>) over HTTPS.
+      KavKrish Apps does not operate any backend server for AdPulse and never collects, transmits, sells,
+      or stores your Google account credentials, OAuth tokens, or AdMob statistics on third-party servers.
+    </div>
+
+    <h2>1. Information Accessed via Google OAuth 2.0</h2>
+    <p>When you choose to sign in with Google, AdPulse requests the following OAuth 2.0 scopes:</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/admob.readonly</code> — Read your AdMob publisher account metadata, apps, ad units, and reporting data.</li>
+      <li><code>https://www.googleapis.com/auth/admob.report</code> — Generate AdMob Network and Mediation performance reports.</li>
+      <li><code>https://www.googleapis.com/auth/admob.monetization</code> <em>(optional, requested only if you explicitly enable write access)</em> — Create apps or ad units on allowlisted AdMob accounts.</li>
+    </ul>
+    <p>
+      All data returned by Google (publisher ID, currency, timezone, apps, ad units, earnings, impressions,
+      clicks, requests, match rate, eCPM, and country/format breakdowns) is rendered directly on your device
+      in memory and is never uploaded to KavKrish Apps or any third party.
+    </p>
+
+    <h2>2. Google API Services User Data Policy (Limited Use)</h2>
+    <p>
+      AdPulse for AdMob's use and transfer to any other app of information received from Google APIs will
+      adhere to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener" target="_blank">
+        Google API Services User Data Policy
+      </a>, including the Limited Use requirements:
+    </p>
+    <ul>
+      <li>Google user data is used solely to display and manage your own AdMob statistics and inventory inside the app.</li>
+      <li>Google user data is never transferred, sold, or shared with third parties, advertisers, or data brokers.</li>
+      <li>Google user data is not used to train generalized AI or machine-learning models.</li>
+      <li>No human at KavKrish Apps has access to your Google AdMob data.</li>
+    </ul>
+
+    <h2>3. Local Storage on Your Device</h2>
+    <p>AdPulse stores only minimal app preferences locally on your device using Android Jetpack DataStore:</p>
+    <ul>
+      <li>Your selected Google account email (so you remain signed in across app restarts).</li>
+      <li>Your selected AdMob publisher account resource ID (if you manage multiple accounts).</li>
+      <li>Demo Mode status and Light/Dark/System theme preference.</li>
+    </ul>
+    <p>
+      OAuth access tokens are obtained from and managed by Google Play Services on your device and are held
+      only in volatile memory during your session.
+    </p>
+
+    <h2>4. Demo Mode</h2>
+    <p>
+      If you choose <strong>Explore Demo Account</strong>, no Google sign-in occurs and all displayed metrics,
+      apps, and ad units are synthetic sample data generated locally on your device.
+    </p>
+
+    <h2>5. Third-Party Services, Analytics &amp; Ads</h2>
+    <p>
+      AdPulse does not include third-party analytics SDKs, crash trackers, or third-party data-collection
+      libraries. Network connections are made solely to Google Play Services (authentication) and
+      <code>https://admob.googleapis.com</code> (official AdMob API), with HTTPS enforced via Android
+      Network Security Configuration.
+    </p>
+
+    <h2>6. Exporting &amp; Sharing Reports</h2>
+    <p>
+      If you tap the CSV Export button on the Reports screen, the app creates a CSV summary locally and hands
+      it to the Android system share sheet so you can choose where to send or save it.
+    </p>
+
+    <h2>7. Data Retention &amp; Deletion</h2>
+    <p>
+      Because KavKrish Apps does not store any user data on external servers, you can delete all local app data
+      at any time by:
+    </p>
+    <ul>
+      <li>Tapping <strong>Sign Out</strong> inside the app's Settings screen (which clears saved session preferences and invalidates the local Play Services token).</li>
+      <li>Uninstalling the app or clearing app storage in Android Settings.</li>
+      <li>Revoking AdPulse's Google API access anytime at <a href="https://myaccount.google.com/permissions" rel="noopener" target="_blank">myaccount.google.com/permissions</a>.</li>
+    </ul>
+
+    <h2>8. Children's Privacy</h2>
+    <p>
+      AdPulse is a developer/publisher analytics tool intended for Google AdMob account holders (18+ per
+      Google AdMob terms) and is not directed to children under 13.
+    </p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy if app functionality or legal requirements change. Updates will be
+      posted at this URL with a revised "Last updated" date.
+    </p>
+
+    <h2>10. Contact Us</h2>
+    <p>
+      <strong>KavKrish Apps</strong><br />
+      Email: <a href="mailto:kavkrishapps@gmail.com">kavkrishapps@gmail.com</a><br />
+      Website: <a href="https://kavkrishapps.in/" rel="noopener" target="_blank">https://kavkrishapps.in/</a>
+    </p>
+
+    <footer>
+      AdPulse for AdMob &middot; package <code>com.adpulse.admob</code> &middot; &copy; 2026 KavKrish Apps &middot;
+      Unofficial client not affiliated with Google LLC.
+    </footer>
+  </main>
+</body>
+</html>
