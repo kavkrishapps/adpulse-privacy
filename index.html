@@ -89,7 +89,7 @@
     </nav>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 21 December 2026</p>
+    <p class="updated">Last updated: 24 December 2026</p>
 
     <p>
       <strong>AdPulse for AdMob</strong> (package <code>com.adpulse.admob</code>) is an unofficial Android client
@@ -139,10 +139,12 @@
       <li>Your selected Google account email (so you remain signed in across app restarts).</li>
       <li>Your selected AdMob publisher account resource ID (if you manage multiple accounts).</li>
       <li>Demo Mode status and Light/Dark/System theme preference.</li>
+      <li>Pro entitlement, rewards points balance, 24-hour access expiry, widget first-use timestamp, and processed purchase tokens for Google Play Billing support.</li>
     </ul>
     <p>
       OAuth access tokens are obtained from and managed by Google Play Services on your device and are held
-      only in volatile memory during your session.
+      only in volatile memory during your session. Cached dashboard summaries and apps are stored in the
+      app's private storage and cleared when you sign out.
     </p>
 
     <h2>4. Demo Mode</h2>
@@ -153,19 +155,36 @@
 
     <h2>5. Third-Party Services, Analytics &amp; Ads</h2>
     <p>
-      AdPulse does not include third-party analytics SDKs, crash trackers, or third-party data-collection
-      libraries. Network connections are made solely to Google Play Services (authentication) and
-      <code>https://admob.googleapis.com</code> (official AdMob API), with HTTPS enforced via Android
-      Network Security Configuration.
+      AdPulse does not include third-party analytics SDKs, crash trackers, or third-party data-broker
+      libraries. Network connections are made to Google Play Services (authentication and billing),
+      <code>https://admob.googleapis.com</code> (official AdMob API), and Google's Mobile Ads SDK.
+    </p>
+    <p>
+      AdPulse displays advertisements to free users using the <strong>Google Mobile Ads SDK</strong>.
+      Google may collect device identifiers (including the Android Advertising ID where permitted), IP
+      address, app interaction and ad performance data to deliver, measure, and improve ads, subject to
+      <a href="https://policies.google.com/technologies/ads" rel="noopener" target="_blank">Google's Advertising policies</a>.
+      Pro and active 24-hour access users do not see banner or native ads. AdPulse itself does not receive
+      or store your advertising ID on any server.
     </p>
 
-    <h2>6. Exporting &amp; Sharing Reports</h2>
+    <h2>6. In-App Purchases, Pro &amp; Rewards Points</h2>
+    <p>
+      In-app purchases are processed by <strong>Google Play Billing</strong>; KavKrish Apps never receives
+      your payment card details. The app stores your purchase entitlement (Pro status, points balance,
+      24-hour access expiry, and processed purchase tokens) locally on your device to unlock features and
+      prevent duplicate crediting. Rewarded ads are provided by Google AdMob and grant 1 point per completed
+      view. Points and entitlements have no cash value and are tied to your app installation/Google Play
+      account. Refunds and purchase issues are handled under Google Play's policies.
+    </p>
+
+    <h2>7. Exporting &amp; Sharing Reports</h2>
     <p>
       If you tap the CSV Export button on the Reports screen, the app creates a CSV summary locally and hands
       it to the Android system share sheet so you can choose where to send or save it.
     </p>
 
-    <h2>7. Data Retention &amp; Deletion</h2>
+    <h2>8. Data Retention &amp; Deletion</h2>
     <p>
       Because KavKrish Apps does not store any user data on external servers, you can delete all local app data
       at any time by:
@@ -176,19 +195,19 @@
       <li>Revoking AdPulse's Google API access anytime at <a href="https://myaccount.google.com/permissions" rel="noopener" target="_blank">myaccount.google.com/permissions</a>.</li>
     </ul>
 
-    <h2>8. Children's Privacy</h2>
+    <h2>9. Children's Privacy</h2>
     <p>
       AdPulse is a developer/publisher analytics tool intended for Google AdMob account holders (18+ per
       Google AdMob terms) and is not directed to children under 13.
     </p>
 
-    <h2>9. Changes to This Policy</h2>
+    <h2>10. Changes to This Policy</h2>
     <p>
       We may update this Privacy Policy if app functionality or legal requirements change. Updates will be
       posted at this URL with a revised "Last updated" date.
     </p>
 
-    <h2>10. Contact Us</h2>
+    <h2>11. Contact Us</h2>
     <p>
       <strong>KavKrish Apps</strong><br />
       Email: <a href="mailto:kavkrishapps@gmail.com">kavkrishapps@gmail.com</a><br />
